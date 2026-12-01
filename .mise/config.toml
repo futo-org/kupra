@@ -3,7 +3,7 @@ pin = true
 lockfile = true
 
 [tools]
-go = "1.27.3"
+go = "1.27.4"
 golangci-lint = "2.15.0"
 zizmor = "1.31.1"
 "go:sigs.k8s.io/controller-tools/cmd/controller-gen" = "0.23.0"
