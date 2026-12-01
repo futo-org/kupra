@@ -10,7 +10,7 @@ require (
 	github.com/fluxcd/pkg/ssa v0.83.0
 	github.com/go-jose/go-jose/v4 v4.1.6
 	github.com/go-logr/logr v1.4.4
-	github.com/google/cel-go v0.31.0
+	github.com/google/cel-go v0.32.0
 	github.com/gorilla/securecookie v1.1.2
 	github.com/kubernetes-csi/external-snapshotter/client/v8 v8.7.0
 	github.com/zitadel/oidc/v3 v3.51.17
