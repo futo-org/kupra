@@ -29,7 +29,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup mise
-        uses: jdx/mise-action@82a612c5ab8bcda7cc5db6b7e81a8e7584c3dc6e # v5.2.3
+        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
 
       - name: Diff the rendered chart
         run: mise run chart:diff >"$RUNNER_TEMP/chart.diff"
@@ -63,7 +63,7 @@ jobs:
           } >>"$GITHUB_OUTPUT"
 
       - name: Comment the diff
-        uses: immich-app/devtools/actions/sticky-comment@0135acd12ad9f3369b94a2aa3c0ae8c835a4e926 # sticky-comment-action-v1.0.0
+        uses: immich-app/devtools/actions/sticky-comment@5f79a5a552b30a23aa7984ffa06c3dbfaf4330f6 # sticky-comment-action-v1.1.0
         with:
           id: chart-diff
           body: ${{ steps.comment.outputs.body }}
