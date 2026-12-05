@@ -28,7 +28,7 @@
     "output": "node_modules/.cache/crd-generate"
   },
   "dependencies": {
-    "@immich/ui": "^0.92.0",
+    "@immich/ui": "^0.96.0",
     "@mdi/js": "^7.4.47",
     "@tanstack/svelte-query": "^6.3.11",
     "luxon": "^3.7.2"
